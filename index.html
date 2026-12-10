@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f6f2" />
+  <title>拾级 · 六级备考</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <main class="phone-shell">
+    <div class="app-scroll" id="app-scroll">
+      <header class="topbar">
+        <button class="brand" data-view="home" aria-label="回到首页"><span class="brand-mark">拾</span><span>拾级<span class="brand-dot">.</span></span></button>
+        <div class="top-actions"><span class="streak"><span class="flame">✦</span> 7 天</span><button class="avatar" data-view="profile" aria-label="个人中心">林</button></div>
+      </header>
+      <section id="view" aria-live="polite"></section>
+    </div>
+    <nav class="tabbar" aria-label="主导航">
+      <button class="tab active" data-view="home"><span class="tab-icon">⌂</span><span>首页</span></button>
+      <button class="tab" data-view="words"><span class="tab-icon">Aa</span><span>背单词</span></button>
+      <button class="tab" data-view="writing"><span class="tab-icon">✎</span><span>写作文</span></button>
+      <button class="tab" data-view="practice"><span class="tab-icon">▤</span><span>做练习</span></button>
+      <button class="tab" data-view="profile"><span class="tab-icon">◉</span><span>我的</span></button>
+    </nav>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="data/cet6-vocabulary.js?v=3"></script>
+  <script src="data/exam-content.js?v=6"></script>
+  <script src="app.js?v=12"></script>
+</body>
+</html>
